@@ -1,9 +1,9 @@
 {
  "id": "/corsa/",
- "name": "Corsa al Tramonto",
- "short_name": "Corsa",
- "description": "Gioco di corse 3D nel browser: 30 auto sportive, 5 mappe, drift e gare online con gli amici.",
- "lang": "it",
+ "name": "Sunset Race",
+ "short_name": "Sunset Race",
+ "description": "3D racing game in your browser: 30 sports cars, 5 maps, drifting and online races with friends.",
+ "lang": "en",
  "start_url": "/corsa/",
  "scope": "/corsa/",
  "display": "fullscreen",
